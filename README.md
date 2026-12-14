@@ -7,7 +7,7 @@ This project was developed as a practical exercise after a course lesson explain
 After learning how Insertion Sort works, I wanted to translate that understanding directly into code. Although the implementation is small, it helped me understand the algorithm's step-by-step behavior and how its logic is applied in practice.
 
 ## How Insertion Sort Works
-
+![Insertion Sort Visualization]([images/insertion-sort.gif](https://www.lavivienpost.net/wp-content/uploads/2022/01/insertion-600.gif))
 Insertion Sort works similarly to sorting playing cards in your hand. It builds a sorted section of the array one element at a time.
 
 The algorithm follows these steps:
